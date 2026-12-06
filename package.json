@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "keywords": ["vite", "plugin", "fadogen", "https", "tls", "certificates", "localhost", "development"],
-  "homepage": "https://github.com/fadogen/vite-plugin#readme",
+  "homepage": "https://github.com/fouteox/fadogen-vite-plugin#readme",
   "bugs": {
-    "url": "https://github.com/fadogen/vite-plugin/issues"
+    "url": "https://github.com/fouteox/fadogen-vite-plugin/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fadogen/vite-plugin.git"
+    "url": "git+https://github.com/fouteox/fadogen-vite-plugin.git"
   },
   "author": "Florian Oster <florian.oster@fadogen.app>",
   "files": [
