@@ -4,7 +4,16 @@
   "description": "Vite plugin to auto-load Fadogen TLS certificates for local HTTPS development.",
   "type": "module",
   "license": "MIT",
-  "keywords": ["vite", "plugin", "fadogen", "https", "tls", "certificates", "localhost", "development"],
+  "keywords": [
+    "vite",
+    "plugin",
+    "fadogen",
+    "https",
+    "tls",
+    "certificates",
+    "localhost",
+    "development"
+  ],
   "homepage": "https://github.com/fouteox/fadogen-vite-plugin#readme",
   "bugs": {
     "url": "https://github.com/fouteox/fadogen-vite-plugin/issues"
@@ -17,11 +26,8 @@
   "files": [
     "dist"
   ],
-  "main": "./dist/index.js",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
   "exports": {
-    ".": "./dist/index.js",
+    ".": "./dist/index.mjs",
     "./package.json": "./package.json"
   },
   "scripts": {
@@ -36,9 +42,10 @@
   },
   "devDependencies": {
     "@types/node": "^24.9.1",
-    "bumpp": "^10.3.1",
-    "tsdown": "^0.15.9",
+    "bumpp": "^12.3.0",
+    "tsdown": "^0.23.7",
     "typescript": "^5.9.3",
-    "vitest": "^4.0.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }

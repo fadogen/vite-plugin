@@ -21,9 +21,13 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      # The runner's own Node.js, which meets the >=20.19 floor of Vite and Vitest.
+      # The runner's own Node.js, which meets the ^22.18 floor of tsdown and
+      # bumpp, above the ^22.12 floor of Vitest.
       - run: node --version
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npx vitest run
       - run: npm run build
+      # tsdown writes the package.json exports from the build output, so a
+      # committed package.json that no longer matches the build fails here.
+      - run: git diff --exit-code -- package.json
